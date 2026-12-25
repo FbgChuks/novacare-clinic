@@ -1,11 +1,7 @@
-# NovaCare Clinic — Clinic Website
+# NovaCare Clinic
 
-Portfolio project built by Mr. Mekky / TechOctopus NG.
+Family and specialist clinic website for a Lagos healthcare provider: online appointment booking with specialty/doctor/date/time-slot selection, services, care pathways, doctor profiles, health-check packages with family pricing, facilities, HMO information and FAQs.
 
-A responsive multi-section website with working JavaScript interactions, accessible semantic HTML, SEO meta and inline SVG favicon. No backend; forms show a success state.
+**Live:** https://fbgchuks.github.io/novacare-clinic/
 
-## Run locally
-Open `index.html` in a browser, or serve the folder with any static server.
-
-## Tech
-HTML, CSS, vanilla JavaScript.
+Portfolio project by Mr. Mekky / TechOctopus NG. Built with semantic HTML, modern CSS and vanilla JavaScript. Photography via Unsplash.

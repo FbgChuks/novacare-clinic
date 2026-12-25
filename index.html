@@ -1,16 +1,228 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NovaCare Clinic — Family medicine and specialist care</title><meta name="description" content="NovaCare Clinic: Family medicine and specialist care. Family medicine, paediatrics, dental and diagnostics under one calm roof.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23155e75'/><text x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-family='Georgia'>NC</text></svg>">
-<link rel="stylesheet" href="styles.css"></head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header><a class="logo" href="#">NovaCare Clinic</a><nav aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav><button id="navBtn" aria-label="Menu">☰</button></header>
-<main id="main">
-<section class="hero"><p class="eyebrow">Family medicine and specialist care</p><h1>Care that listens first.</h1><p>Family medicine, paediatrics, dental and diagnostics under one calm roof.</p><a class="btn" href="#services">Book an appointment</a></section>
-<section id="services"><h2>What we do</h2><div class="grid"><article class="card"><h3>Family Medicine</h3><p>Everyday care, chronic condition reviews and health checks.</p></article><article class="card"><h3>Paediatrics</h3><p>Immunisation, growth checks and child-friendly consultations.</p></article><article class="card"><h3>Dental & Diagnostics</h3><p>Cleaning, fillings, lab tests and ultrasound on site.</p></article></div></section>
-<section id="doctors"><h2>Meet the team</h2><div class="grid"><article class="card"><h3>Dr. A. Bello</h3><p>Family Medicine</p></article><article class="card"><h3>Dr. C. Eze</h3><p>Paediatrics</p></article><article class="card"><h3>Dr. F. Adeyemi</h3><p>Dental Surgery</p></article></div></section>
-<section id="appointment"><h2>Book an appointment</h2><form id="bookForm" novalidate><label>Name<input name="name" required></label><label>Phone<input name="phone" required></label><label>Department<select name="dept"><option>Family Medicine</option><option>Paediatrics</option><option>Dental</option><option>Diagnostics</option></select></label><label>Date<input type="date" name="date" required></label><button class="btn">Book appointment</button><p class="msg" role="status"></p></form></section>
-<section id="about"><h2>About NovaCare Clinic</h2><p>We are a Lagos-based team focused on clear communication, fair pricing and reliable follow-through. Every enquiry gets a named contact and a written next step.</p></section>
-<section id="contact"><h2>Contact</h2><p>Email: <a href="mailto:care@novacare.example">care@novacare.example</a><br>Phone: +234 800 555 0105<br>Open Monday to Saturday, 9am to 6pm.</p></section>
-</main><footer><p>© 2026 NovaCare Clinic. All rights reserved.</p></footer>
-<script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaCare Clinic — Family Medicine, Specialists & Health Checks in Lagos</title>
+<meta name="description" content="NovaCare Clinic, Lekki Lagos. Family medicine, paediatrics, cardiology, women's health, diagnostics and executive health checks. Book an appointment online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6e6e'/%3E%3Cpath d='M28 14h8v14h14v8H36v14h-8V36H14v-8h14z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="emergency"><span class="pulse" aria-hidden="true"></span> Emergency &amp; urgent care open 24 hours <a href="tel:+2348005550142">Call +234 800 555 0142</a><span class="em-sep">·</span><span class="em-hide">14 Adeola Odeku Street, Victoria Island, Lagos</span></div>
+
+<header class="navwrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">+</span><span>Nova<strong>Care</strong><small>CLINIC · LAGOS</small></span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="links" id="links">
+      <a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#pathways">Care pathways</a><a href="#checks">Health checks</a><a href="#facilities">Facilities</a><a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-coral nav-cta" href="#book">Book appointment</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> Trusted family &amp; specialist care</p>
+      <h1>Good health,<br><em>looked after</em><br>properly.</h1>
+      <p class="lede">From your child's first fever to your father's heart check, one clinic that knows your family by name. Same-day appointments, on-site lab and imaging, and doctors who explain things in plain language.</p>
+      <div class="hero-actions">
+        <a class="btn btn-coral btn-lg" href="#book">Book a visit →</a>
+        <a class="btn btn-ghost btn-lg" href="#checks">View health checks</a>
+      </div>
+      <ul class="hero-proof">
+        <li><strong data-count="18">0</strong><span>specialties<br>under one roof</span></li>
+        <li><strong><span data-count="45">0</span>k+</strong><span>patients cared<br>for since 2012</span></li>
+        <li><strong><span data-count="24">0</span>/7</strong><span>emergency &amp;<br>urgent care</span></li>
+      </ul>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1100&q=80" alt="NovaCare doctor consulting warmly with a patient">
+        <div class="photo-badge"><span class="dot"></span><div><strong>Next available today</strong><small>Family medicine · from 2:40 pm</small></div></div>
+      </div>
+    </div>
+
+    <!-- BOOKING CARD -->
+    <aside class="booking" id="book" aria-label="Book an appointment">
+      <div class="booking-head">
+        <div><h2>Book an appointment</h2><p>Confirmed instantly. No payment today.</p></div>
+        <span class="step-pill" id="stepPill">Step 1 of 2</span>
+      </div>
+      <form id="bookForm" novalidate>
+        <label>Specialty
+          <select id="specialty" required>
+            <option value="">Choose a specialty…</option>
+            <option>Family Medicine</option><option>Paediatrics</option><option>Cardiology</option>
+            <option>Women's Health</option><option>Dental</option><option>Physiotherapy</option>
+          </select>
+        </label>
+        <label>Doctor
+          <select id="doctor" required disabled><option value="">Choose specialty first</option></select>
+        </label>
+        <div class="form-row">
+          <label>Preferred date<input type="date" id="date" required></label>
+          <label>Visit type
+            <select id="visitType"><option>In clinic</option><option>Video consultation</option></select>
+          </label>
+        </div>
+        <fieldset class="slots-wrap"><legend>Available times <span id="slotHint">— pick a date</span></legend>
+          <div class="slots" id="slots"><p class="slot-empty">Select a specialty, doctor and date to see open times.</p></div>
+        </fieldset>
+        <div id="patientFields" hidden>
+          <div class="form-row">
+            <label>Full name<input id="pname" type="text" placeholder="e.g. Adaeze Okafor" autocomplete="name"></label>
+            <label>Phone<input id="pphone" type="tel" placeholder="0803 000 0000" autocomplete="tel"></label>
+          </div>
+          <label>What is this visit about? <span class="opt">(optional)</span><input id="preason" type="text" placeholder="e.g. Persistent cough for two weeks"></label>
+        </div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="btn btn-coral btn-block btn-lg" type="submit" id="bookBtn">Continue →</button>
+        <p class="booking-note">Free cancellation up to 2 hours before. HMO patients: bring your card and authorisation code if your plan requires one.</p>
+      </form>
+      <div class="booking-success" id="bookSuccess" hidden>
+        <div class="success-icon">✓</div>
+        <h3>You're booked in</h3>
+        <p id="successText"></p>
+        <div class="ref-box"><span>Booking reference</span><strong id="bookRef"></strong></div>
+        <p class="booking-note">A confirmation text is on its way. Please arrive 10 minutes early and bring any previous test results.</p>
+        <button class="btn btn-ghost btn-block" id="bookAgain">Book another appointment</button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust wrap" aria-label="Insurance and accreditations">
+  <p>We accept major HMO plans</p>
+  <div class="hmo"><span>Hygeia HMO</span><span>AXA Mansard</span><span>Avon HMO</span><span>Reliance Health</span><span>Leadway Health</span><span>Clearline</span></div>
+</section>
+
+<!-- SERVICES -->
+<section class="section wrap" id="services">
+  <div class="sec-head"><div><p class="eyebrow"><span></span> Services</p><h2>Care for every<br>stage of life</h2></div>
+  <p class="sec-lede">Consultations, diagnostics and treatment in one visit wherever possible, so you are not sent across town for a blood test.</p></div>
+  <div class="bento">
+    <article class="svc svc-wide">
+      <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=1000&q=80" alt="Family doctor examining a patient" loading="lazy">
+      <div><span class="svc-icon">🩺</span><h3>Family Medicine</h3><p>Your first call for everything: fevers, blood pressure, diabetes care, vaccinations and referrals when you need a specialist.</p><a href="#book" data-book="Family Medicine">Book family medicine →</a></div>
+    </article>
+    <article class="svc">
+      <img src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?auto=format&fit=crop&w=800&q=80" alt="Paediatric consultation" loading="lazy">
+      <div><span class="svc-icon">🧸</span><h3>Paediatrics</h3><p>Child-friendly doctors, immunisations and growth checks from newborn to teenager.</p><a href="#book" data-book="Paediatrics">Book paediatrics →</a></div>
+    </article>
+    <article class="svc">
+      <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=80" alt="Cardiology diagnostics" loading="lazy">
+      <div><span class="svc-icon">❤️</span><h3>Cardiology</h3><p>ECG, echocardiogram, stress testing and long-term heart health plans.</p><a href="#book" data-book="Cardiology">Book cardiology →</a></div>
+    </article>
+    <article class="svc">
+      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" alt="Women's health specialist" loading="lazy">
+      <div><span class="svc-icon">🌸</span><h3>Women's Health</h3><p>Antenatal care, fertility support, cervical screening and menopause care.</p><a href="#book" data-book="Women's Health">Book women's health →</a></div>
+    </article>
+    <article class="svc">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80" alt="Video consultation from home" loading="lazy">
+      <div><span class="svc-icon">💻</span><h3>Telemedicine</h3><p>See a doctor by video from home or office. Prescriptions sent to your pharmacy.</p><a href="#book" data-book="Family Medicine">Book a video visit →</a></div>
+    </article>
+    <article class="svc svc-wide svc-dark">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80" alt="Doctor reviewing digital test results" loading="lazy">
+      <div><span class="svc-icon">🔬</span><h3>Lab &amp; Imaging On Site</h3><p>Full laboratory, ultrasound, X-ray and ECG in the building. Most results the same day, explained by your doctor, not just handed over.</p><a href="#checks">See health check packages →</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- PATHWAYS -->
+<section class="pathways" id="pathways">
+  <div class="wrap">
+    <div class="sec-head light"><div><p class="eyebrow"><span></span> Care pathways</p><h2>A clear plan,<br>not just a prescription</h2></div>
+    <p class="sec-lede">For long-term conditions we map the whole journey with you: tests, treatment, follow-ups and what to watch for at home.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-path="heart" role="tab">Heart health</button>
+      <button class="tab" data-path="diabetes" role="tab">Diabetes care</button>
+      <button class="tab" data-path="mother" role="tab">Mother &amp; baby</button>
+      <button class="tab" data-path="child" role="tab">Child wellness</button>
+    </div>
+    <div class="path-panel" id="pathPanel"></div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section wrap" id="doctors">
+  <div class="sec-head"><div><p class="eyebrow"><span></span> Our doctors</p><h2>Meet the people<br>who will care for you</h2></div>
+  <p class="sec-lede">Consultant-led teams, Nigerian and international training, and enough time in every appointment to actually listen.</p></div>
+  <div class="doctors" id="doctorGrid"></div>
+</section>
+
+<!-- HEALTH CHECKS -->
+<section class="checks" id="checks">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow"><span></span> Health checks</p><h2>Know where<br>you stand</h2></div>
+    <div class="toggle-wrap"><span>Individual</span><button class="toggle" id="planToggle" aria-label="Toggle family pricing"><span></span></button><span>Family of 4 <em>save 20%</em></span></div></div>
+    <div class="plans" id="plans"></div>
+    <p class="checks-note">All packages include a doctor's review of your results and a written health plan. Fasting required for blood tests: morning appointments recommended.</p>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<section class="section wrap" id="facilities">
+  <div class="sec-head"><div><p class="eyebrow"><span></span> Facilities</p><h2>Calm spaces,<br>serious equipment</h2></div>
+  <p class="sec-lede">Private consulting rooms, a dedicated children's wing, day-surgery theatre and recovery suites.</p></div>
+  <div class="gallery">
+    <figure class="g-tall"><img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=900&q=80" alt="Modern hospital interior" loading="lazy"><figcaption>Main reception &amp; waiting lounge</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=80" alt="Day surgery theatre" loading="lazy"><figcaption>Day-surgery theatre</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=80" alt="Surgical team at work" loading="lazy"><figcaption>Consultant-led procedures</figcaption></figure>
+    <figure class="g-wide"><img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&q=80" alt="Nurse supporting an elderly patient" loading="lazy"><figcaption>Elderly &amp; chronic care support</figcaption></figure>
+  </div>
+  <div class="stories">
+    <blockquote><p>“They found my father's blood pressure problem at a routine check and managed it before it became an emergency. That is why our whole family comes here.”</p><footer>— Chiamaka, Lekki Phase 1</footer></blockquote>
+    <blockquote><p>“Booked at 9am, seen by 11, lab results explained the same afternoon. I have never had a clinic visit run that smoothly in Lagos.”</p><footer>— Tunde, Victoria Island</footer></blockquote>
+    <blockquote><p>“The paediatric team turned my daughter's fear of doctors around. She asks for Dr. Bello by name now.”</p><footer>— Mrs. Adeyemi, Ikoyi</footer></blockquote>
+  </div>
+</section>
+
+<!-- FAQ + CONTACT -->
+<section class="section wrap faq-grid" id="faq">
+  <div>
+    <p class="eyebrow"><span></span> Questions</p><h2 class="faq-title">Before you visit</h2>
+    <div class="faq">
+      <details><summary>Do I need an appointment, or can I walk in?</summary><p>Walk-ins are welcome for urgent care, 24 hours. For specialist consultations we recommend booking so your doctor has your records ready and you are not kept waiting.</p></details>
+      <details><summary>Which HMO plans do you accept?</summary><p>Hygeia, AXA Mansard, Avon, Reliance Health, Leadway Health and Clearline, among others. Bring your HMO card; some plans need an authorisation code for specialist visits, which our front desk can help you obtain.</p></details>
+      <details><summary>How fast will I get my test results?</summary><p>Most blood tests return the same day. Imaging is reported within 24 hours. Your doctor reviews every result with you, in person or by phone, and sends a copy to your email.</p></details>
+      <details><summary>Can I see a doctor by video?</summary><p>Yes. Choose “Video consultation” when booking. You will receive a secure link by text and email. If the doctor needs to examine you in person, the follow-up visit is free within 7 days.</p></details>
+      <details><summary>What should I bring to my first visit?</summary><p>A photo ID, your HMO card if applicable, a list of current medication, and any previous test results or scans. Arriving 10 minutes early helps us complete your registration.</p></details>
+    </div>
+  </div>
+  <aside class="contact-card">
+    <h3>Visit us</h3>
+    <p><strong>NovaCare Clinic</strong><br>14 Adeola Odeku Street,<br>Victoria Island, Lagos</p>
+    <ul class="hours">
+      <li><span>Mon – Fri</span><strong>8:00 am – 8:00 pm</strong></li>
+      <li><span>Saturday</span><strong>9:00 am – 6:00 pm</strong></li>
+      <li><span>Sunday</span><strong>10:00 am – 4:00 pm</strong></li>
+      <li class="always"><span>Emergency</span><strong>Open 24 hours</strong></li>
+    </ul>
+    <a class="btn btn-coral btn-block" href="tel:+2348005550142">Call +234 800 555 0142</a>
+    <a class="btn btn-ghost btn-block" href="mailto:care@novacare.example">care@novacare.example</a>
+    <p class="parking">Free patient parking on site · Wheelchair accessible · Children's play corner</p>
+  </aside>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div><a class="brand light" href="#top"><span class="logo">+</span><span>Nova<strong>Care</strong><small>CLINIC · LAGOS</small></span></a>
+    <p>Family and specialist healthcare in Victoria Island, Lagos, since 2012.</p></div>
+    <nav><h4>Services</h4><a href="#services">Family medicine</a><a href="#services">Paediatrics</a><a href="#services">Cardiology</a><a href="#checks">Health checks</a></nav>
+    <nav><h4>Patients</h4><a href="#book">Book appointment</a><a href="#doctors">Our doctors</a><a href="#faq">HMO &amp; billing</a><a href="#faq">FAQs</a></nav>
+    <nav><h4>Contact</h4><a href="tel:+2348005550142">+234 800 555 0142</a><a href="mailto:care@novacare.example">care@novacare.example</a><span>14 Adeola Odeku St, VI, Lagos</span></nav>
+  </div>
+  <div class="wrap foot-base"><span>© 2026 NovaCare Clinic. In an emergency, call the clinic or go to your nearest emergency department.</span><span>Privacy · Terms · Patient rights</span></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
